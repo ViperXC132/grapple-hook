@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "grapplinghooks",
+	"version": "1.0.0",
+	"name": "Grappling Hooks",
+	"description": "Three tiers of grappling hooks: reel, swing and launch.",
+	"authors": ["Divine", "MakeForge"],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/grapplinghooks/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.makeforge.grapple.GrapplingHooks"],
+		"client": ["com.makeforge.grapple.client.GrapplingHooksClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

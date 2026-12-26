@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "#minecraft:diamond_tool_materials",
+    "H": "grapplinghooks:iron_grappling_hook",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    " DD",
+    " HD",
+    "S  "
+  ],
+  "result": {
+    "id": "grapplinghooks:diamond_grappling_hook"
+  }
+}
